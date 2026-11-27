@@ -10,6 +10,7 @@ on:
   push:
     branches:
       - master
+      - main
   schedule:
     - cron: "0 12 * * 1" # see https://docs.github.com/en/actions/reference/events-that-trigger-workflows#scheduled-events
 jobs:
@@ -24,10 +25,10 @@ jobs:
       - name: Setup Node.js 🔧
         uses: actions/setup-node@v3.8.1
         with:
-          node-version: 18.x
+          node-version: 24.x
 
-      - name: Update npm 🚀
-        run: npm install -g npm@latest
+      - #name: Update npm 🚀
+        #run: npm install -g npm@latest
 
       - name: Install and Build 🔧 # Build the Project
         run: |
