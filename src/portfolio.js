@@ -148,10 +148,10 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Équipe de construction et d'électronique",
-      company: "Escaparium",
-      companylogo: require("./assets/images/logo-escape.png"),
-      date: "Juin 2023 – Aujourd'hui",
+      role: "Technicien d'atelier",
+      company: "Innovation CR34TE",
+      companylogo: require("./assets/images/logo-cr34te.png"),
+      date: "Juin 2024 – Aujourd'hui",
       desc: "Je construis des salles d'évasion au sein d'une équipe.",
       descBullets: [
         "Assemblage de structures en bois",
@@ -162,7 +162,7 @@ const workExperiences = {
       role: "Équipe de construction et d'électronique",
       company: "Escaparium",
       companylogo: require("./assets/images/logo-escape.png"),
-      date: "Juin 2023 – Aujourd'hui",
+      date: "Juin 2023 – Juin 2024",
       desc: "Je construis des salles d'évasion au sein d'une équipe.",
       descBullets: [
         "Assemblage de structures en bois",
