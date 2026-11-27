@@ -157,6 +157,17 @@ const workExperiences = {
         "Assemblage de structures en bois",
         "Assemblage et soudage de pièces électroniques"
       ]
+    },
+        {
+      role: "Équipe de construction et d'électronique",
+      company: "Escaparium",
+      companylogo: require("./assets/images/logo-escape.png"),
+      date: "Juin 2023 – Aujourd'hui",
+      desc: "Je construis des salles d'évasion au sein d'une équipe.",
+      descBullets: [
+        "Assemblage de structures en bois",
+        "Assemblage et soudage de pièces électroniques"
+      ]
     }
   ]
 };
