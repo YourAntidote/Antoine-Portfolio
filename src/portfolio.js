@@ -44,17 +44,15 @@ const socialMediaLinks = {
 
 // Skills Section
 
-
 const skillsSection = {
   title: "À propos",
-  subTitle: "Étudiant en technique d'intégration multimédias depuis maintenant 2 ans et demi, j'ai appris et découvert une multidute de languages de programmations et de logiciels :",
+  subTitle:
+    "Étudiant en technique d'intégration multimédias depuis maintenant 2 ans et demi, j'ai appris et découvert une multidute de languages de programmations et de logiciels :",
 
-  
   skills: [
     emoji(
       "Mon objectif de vie est de rejoindre une équipe passionnée travaillant dans le domaine du média interactif. Mon ambition est de contribuer au développement du divertissement interactif, où je pourrais apporter ma créativité et mes compétences pour créer des expériences engageantes et innovantes. Je suis déterminé à être un acteur clé dans la conception et la réalisation de projets multimédias qui captivent et enthousiasment le public, tout en explorant de nouvelles frontières de l'interactivité. Mon rêve est de jouer un rôle significatif dans l'évolution du divertissement interactif et de participer à la création d'expériences inoubliables pour les utilisateurs du monde entier. "
-    ),
-
+    )
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
@@ -109,7 +107,8 @@ const educationInfo = {
     {
       schoolName: "Collège de Mainsonneuve",
       logo: require("./assets/images/logo-college-maisonneuve.png"),
-      subHeader: "Programme en Électronique Programmable(Technologie du Génie Électrique)",
+      subHeader:
+        "Programme en Électronique Programmable(Technologie du Génie Électrique)",
       duration: "Août 2019 - Mai 2021"
     },
     {
@@ -117,8 +116,7 @@ const educationInfo = {
       logo: require("./assets/images/logo-george.png"),
       subHeader: "Profil Comédie Musciale Avancée",
       duration: "Août 2014 - Juin 2019",
-      desc: "Diplôme d'étude secondaire obtenu",
-
+      desc: "Diplôme d'étude secondaire obtenu"
     }
   ]
 };
@@ -180,14 +178,14 @@ const bigProjects = {
     {
       image: require("./assets/images/Sonalux.png"),
       projectName: "Sonalux",
-      projectDesc: "Sonalux est le projet de fin de DEC que j'ai réalisé avec trois autres coéquipiers. Nous avons mis en commun nos trois années d'apprentissage pour créer une œuvre d'interaction audiovisuelle.",
+      projectDesc:
+        "Sonalux est le projet de fin de DEC que j'ai réalisé avec trois autres coéquipiers. Nous avons mis en commun nos trois années d'apprentissage pour créer une œuvre d'interaction audiovisuelle.",
       role: "Rôle: Installateur de l'espace, codeur Arduino et communication entre les microcontrôleurs et l'ordinateur via le réseau (Open Sound Control).",
       technology: "TouchDesigner, Triple projection, Microcontrôleur, Arduino.",
       footerLink: [
         {
           name: "Sonalux - Youtube",
-          url: "https://youtu.be/u8Pi4Thq9Vk",
-          
+          url: "https://youtu.be/u8Pi4Thq9Vk"
         },
         {
           name: "Sonalux - Github",
@@ -198,7 +196,8 @@ const bigProjects = {
     {
       image: require("./assets/images/GuessWhoLoL.png"),
       projectName: "GuessWhoLoL",
-      projectDesc: "GuessWhoLoL est un mini-jeu que j'ai développé dans mon temps libre. Avec mes compétences en langages web, j'ai inséré les informations de tous les personnages fictifs du jeu vidéo 'League of Legends'. En utilisant des listes à cocher dans la barre à navigation et de quelques amis, mon site privé est devenu un mini-jeu inspiré du jeu de société 'Qui Est-ce?'.",
+      projectDesc:
+        "GuessWhoLoL est un mini-jeu que j'ai développé dans mon temps libre. Avec mes compétences en langages web, j'ai inséré les informations de tous les personnages fictifs du jeu vidéo 'League of Legends'. En utilisant des listes à cocher dans la barre à navigation et de quelques amis, mon site privé est devenu un mini-jeu inspiré du jeu de société 'Qui Est-ce?'.",
       technology: "Languages: HTML5, CSS, JavaScript.",
       footerLink: [
         {
@@ -211,7 +210,8 @@ const bigProjects = {
     {
       image: require("./assets/images/rift.png"),
       projectName: "Item's Rift",
-      projectDesc: "Item's Rift est un jeu-quiz que j'ai développé en utilisant des langages web à des fins personnelles. Ce quiz est basé sur l'univers du jeu vidéo 'League of Legends'. (Saison 13)",
+      projectDesc:
+        "Item's Rift est un jeu-quiz que j'ai développé en utilisant des langages web à des fins personnelles. Ce quiz est basé sur l'univers du jeu vidéo 'League of Legends'. (Saison 13)",
       technology: "Languages: HTML5, CSS, JavaScript.",
       footerLink: [
         {
@@ -224,14 +224,14 @@ const bigProjects = {
     {
       image: require("./assets/images/cristal.webp"),
       projectName: "Cristal",
-      projectDesc: "Cristal est un projet à la fois visuel et auditif, où chaque membre de l'équipe avait pour mission de créer une composante en 3D et de l'animer.",
+      projectDesc:
+        "Cristal est un projet à la fois visuel et auditif, où chaque membre de l'équipe avait pour mission de créer une composante en 3D et de l'animer.",
       role: "Rôle: Modélisateur 3D, animateur 3D, monteur vidéo et sonore",
       technology: "Technologie: Maya, Reaper, VCV Rack, DaVinci Resolve",
       footerLink: [
         {
           name: "Cristal - Youtube",
-          url: "https://youtu.be/Jn3yiE3OJA0",
-          
+          url: "https://youtu.be/Jn3yiE3OJA0"
         }
         //  you can add extra buttons here.
       ]
@@ -239,7 +239,8 @@ const bigProjects = {
     {
       image: require("./assets/images/nature.webp"),
       projectName: "Nature pure",
-      projectDesc: "Nature pure est un projet vidéo auxquelle j'ai contribué pendant 2 mois avec mes partenaires. Le projet repose sur la technologie du logiciel MadMapper.",
+      projectDesc:
+        "Nature pure est un projet vidéo auxquelle j'ai contribué pendant 2 mois avec mes partenaires. Le projet repose sur la technologie du logiciel MadMapper.",
       role: "Rôle: Cadreur, monteur vidéo et sonore",
       technology: "Technologie: Reaper, DaVinci Resolve",
       footerLink: [
@@ -252,9 +253,11 @@ const bigProjects = {
     {
       image: require("./assets/images/MDM1.png"),
       projectName: "Mal du Miroir",
-      projectDesc: "Mal du Miroir est un projet vidéo auxquelle j'ai contribué pendant 2 mois avec mes partenaires. Le projet repose sur la technologie du logiciel MadMapper.",
+      projectDesc:
+        "Mal du Miroir est un projet vidéo auxquelle j'ai contribué pendant 2 mois avec mes partenaires. Le projet repose sur la technologie du logiciel MadMapper.",
       role: "Rôle: Cadreur, monteur vidéo et sonore",
-      technology: "Technologie: Maya, Reaper, VCV Rack, DaVinci Resolve et MadMapper",
+      technology:
+        "Technologie: Maya, Reaper, VCV Rack, DaVinci Resolve et MadMapper",
       footerLink: [
         {
           name: "Mal du Miroir - Youtube",
@@ -265,9 +268,11 @@ const bigProjects = {
     {
       image: require("./assets/images/btc.png"),
       projectName: "Mal du Miroir - Behind the scene",
-      projectDesc: "Quelques 'Behind the scene' du projet Mal du Miroir est un projet vidéo auxquelle j'ai contribué.",
+      projectDesc:
+        "Quelques 'Behind the scene' du projet Mal du Miroir est un projet vidéo auxquelle j'ai contribué.",
       role: "Rôle: Cadreur, monteur vidéo et sonore",
-      technology: "Technologie: Maya, Reaper, VCV Rack, DaVinci Resolve et MadMapper",
+      technology:
+        "Technologie: Maya, Reaper, VCV Rack, DaVinci Resolve et MadMapper",
       footerLink: [
         {
           name: "Mal du Miroir (Behind the scene) - Youtube",
@@ -399,7 +404,7 @@ const podcastSection = {
 const contactInfo = {
   title: emoji("Me contacter ☎️"),
   subtitle:
-  "Envie de discuter d'un projet ou simplement de dire bonjour ? Ma boîte de réception est ouverte à tous.",
+    "Envie de discuter d'un projet ou simplement de dire bonjour ? Ma boîte de réception est ouverte à tous.",
   number: "(408) 408-6666",
   email_address: "Antoine_haddad1@yahoo.ca"
 };
