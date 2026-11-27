@@ -158,7 +158,7 @@ const workExperiences = {
         "Assemblage et soudage de pièces électroniques"
       ]
     },
-        {
+    {
       role: "Équipe de construction et d'électronique",
       company: "Escaparium",
       companylogo: require("./assets/images/logo-escape.png"),
