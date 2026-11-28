@@ -267,7 +267,7 @@ const bigProjects = {
       ]
     },
     {
-      image: require("./assets/images/showcase.jpg"),
+      image: require("./assets/images/Signature.jpg"),
       projectName: "Showcase",
       projectDesc: "Une compilation de projets de 2021 à 2024.",
       footerLink: [
