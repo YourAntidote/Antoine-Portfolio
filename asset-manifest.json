@@ -1,18 +1,18 @@
 {
   "files": {
     "main.css": "/Antoine-Portfolio/static/css/main.222b920f.css",
-    "main.js": "/Antoine-Portfolio/static/js/main.ee2a24b0.js",
+    "main.js": "/Antoine-Portfolio/static/js/main.7a5ed2ae.js",
     "static/css/64.bba8fa55.chunk.css": "/Antoine-Portfolio/static/css/64.bba8fa55.chunk.css",
     "static/js/64.5377ac0b.chunk.js": "/Antoine-Portfolio/static/js/64.5377ac0b.chunk.js",
     "static/css/769.b3cbb36b.chunk.css": "/Antoine-Portfolio/static/css/769.b3cbb36b.chunk.css",
     "static/js/769.f4d3e1ab.chunk.js": "/Antoine-Portfolio/static/js/769.f4d3e1ab.chunk.js",
     "static/media/telecommande.png": "/Antoine-Portfolio/static/media/telecommande.df0d94214d1ef65c76c7.png",
     "static/media/main.png": "/Antoine-Portfolio/static/media/main.e6eb8a3a5e3f2c203ce7.png",
+    "static/media/Signature.jpg": "/Antoine-Portfolio/static/media/Signature.882d38e05838a0096fe7.jpg",
     "static/media/crystal.png": "/Antoine-Portfolio/static/media/crystal.f22334a43fa91911bb24.png",
     "static/media/Sonalux.png": "/Antoine-Portfolio/static/media/Sonalux.30f09396ada373aeed41.png",
     "static/media/telephone.png": "/Antoine-Portfolio/static/media/telephone.c31b68ba3e873b2b2270.png",
     "static/media/img14.jpg": "/Antoine-Portfolio/static/media/img14.3bca3b2f10ae32843936.jpg",
-    "static/media/showcase.jpg": "/Antoine-Portfolio/static/media/showcase.9cbb3dd01f6a97b1a0e0.jpg",
     "static/media/Montserrat-Regular.ttf": "/Antoine-Portfolio/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
     "static/media/Agustina.woff": "/Antoine-Portfolio/static/media/Agustina.eb0c59dda4cc308cba96.woff",
     "static/media/contactMailDark.svg": "/Antoine-Portfolio/static/media/contactMailDark.1db650d351729a0f17b4e3104e6a7b7a.svg",
@@ -24,7 +24,7 @@
     "index.html": "/Antoine-Portfolio/index.html",
     "static/media/talksCardBack.svg": "/Antoine-Portfolio/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
     "main.222b920f.css.map": "/Antoine-Portfolio/static/css/main.222b920f.css.map",
-    "main.ee2a24b0.js.map": "/Antoine-Portfolio/static/js/main.ee2a24b0.js.map",
+    "main.7a5ed2ae.js.map": "/Antoine-Portfolio/static/js/main.7a5ed2ae.js.map",
     "64.bba8fa55.chunk.css.map": "/Antoine-Portfolio/static/css/64.bba8fa55.chunk.css.map",
     "64.5377ac0b.chunk.js.map": "/Antoine-Portfolio/static/js/64.5377ac0b.chunk.js.map",
     "769.b3cbb36b.chunk.css.map": "/Antoine-Portfolio/static/css/769.b3cbb36b.chunk.css.map",
@@ -32,6 +32,6 @@
   },
   "entrypoints": [
     "static/css/main.222b920f.css",
-    "static/js/main.ee2a24b0.js"
+    "static/js/main.7a5ed2ae.js"
   ]
 }
