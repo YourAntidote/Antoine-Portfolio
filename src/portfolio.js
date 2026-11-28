@@ -100,7 +100,7 @@ const educationInfo = {
   schools: [
     {
       schoolName: "Université du Québec à Montréal - Montréal",
-      logo: require("./assets/images/logo-uqam.png"),
+      logo: require("./assets/images/logo-uqam.jpg"),
       subHeader: "Communication (création médias - médias interactifs)",
       duration: "Septembre 2024 - Avril 2027"
     },
