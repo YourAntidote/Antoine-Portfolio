@@ -21,9 +21,9 @@ const illustration = {
 
 const greeting = {
   username: "Antoine Haddad",
-  title: "Bienvenue ! Moi c'est Antoine",
+  title: "Salut ! Moi c'est Antoine",
   subTitle: emoji(
-    "Bienvenue sur mon portfolio en ligne, où je partage mes compétences, mon expérience et ma passion pour l'intégration multimédia, le génie électrique et bien plus encore."
+    "Créateur en médias interactifs et technicien en conception électronique et physique. Je conçois des installations et des expériences qui relient le matériel, l'électronique et le numérique."
   ),
   resumeLink:
     "https://drive.google.com/file/d/10QKJe3uKXQXKM0KuiS4jKtFXZNPZDa_z/view?usp=drive_link", // Set to empty to hide the button
@@ -47,11 +47,17 @@ const socialMediaLinks = {
 const skillsSection = {
   title: "À propos",
   subTitle:
-    "Étudiant en technique d'intégration multimédias depuis maintenant 2 ans et demi, j'ai appris et découvert une multidute de languages de programmations et de logiciels :",
+    "Étudiant de troisième année au baccalauréat en communication (création médias – médias interactifs) à l'UQAM, je combine intégration multimédia, programmation et fabrication matérielle :",
 
   skills: [
     emoji(
-      "Mon objectif de vie est de rejoindre une équipe passionnée travaillant dans le domaine du média interactif. Mon ambition est de contribuer au développement du divertissement interactif, où je pourrais apporter ma créativité et mes compétences pour créer des expériences engageantes et innovantes. Je suis déterminé à être un acteur clé dans la conception et la réalisation de projets multimédias qui captivent et enthousiasment le public, tout en explorant de nouvelles frontières de l'interactivité. Mon rêve est de jouer un rôle significatif dans l'évolution du divertissement interactif et de participer à la création d'expériences inoubliables pour les utilisateurs du monde entier. "
+      "⚡ Ma principale force réside dans la conception électronique et physique : câblage, soudage, assemblage de boîtiers, capteurs, microcontrôleurs (Arduino/ESP32) et structures sur mesure"
+    ),
+    emoji(
+      "🎛️ Développement d'installations interactives reliant le monde physique au numérique (communication réseau OSC/MQTT, TouchDesigner, son et vidéo)"
+    ),
+    emoji(
+      "🚀 Passionné par le divertissement interactif, je cherche à rejoindre une équipe créative pour concevoir des expériences immersives et engageantes"
     )
   ],
 
@@ -93,30 +99,23 @@ const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
   schools: [
     {
-      schoolName: "Collège Montmorency",
-      logo: require("./assets/images/logo-college-montmorency.png"),
-      subHeader: "Programme en Techniques d'intégration multimédia",
-      duration: "Août 2021 - Aujourd'hui",
-      desc: "Projets sélectionnés afin d'être publié sur le site officiel du programme.",
-      descBullets: [
-        "https://timmontmorency.myportfolio.com/video-polychrome-2022",
-        "https://timmontmorency.myportfolio.com/image-autoportraits-2021",
-        "https://timmontmorency.myportfolio.com/image-generique-de-film-2021"
-      ]
+      schoolName: "Université du Québec à Montréal - Montréal",
+      logo: require("./assets/images/logo-uqam.png"),
+      subHeader: "Communication (création médias - médias interactifs)",
+      duration: "Septembre 2024 - Avril 2027"
     },
     {
-      schoolName: "Collège de Mainsonneuve",
+      schoolName: "Cégep Montmorency - Laval",
+      logo: require("./assets/images/logo-college-montmorency.png"),
+      subHeader: "Diplômé en Techniques d'intégration multimédia",
+      duration: "Août 2021 - Mai 2024"
+    },
+    {
+      schoolName: "Collège de Maisonneuve - Montréal",
       logo: require("./assets/images/logo-college-maisonneuve.png"),
       subHeader:
-        "Programme en Électronique Programmable(Technologie du Génie Électrique)",
+        "Étude en technique des systèmes ordinés (Technologie du génie électrique)",
       duration: "Août 2019 - Mai 2021"
-    },
-    {
-      schoolName: "École secondaire George-Vanier",
-      logo: require("./assets/images/logo-george.png"),
-      subHeader: "Profil Comédie Musciale Avancée",
-      duration: "Août 2014 - Juin 2019",
-      desc: "Diplôme d'étude secondaire obtenu"
     }
   ]
 };
@@ -124,22 +123,34 @@ const educationInfo = {
 // Your top 3 proficient stacks/tech experience
 
 const techStack = {
-  viewSkillBars: false, //Set it to true to show Proficiency Section
+  viewSkillBars: false, // Passe à true quand tu veux afficher la section
   experience: [
     {
-      Stack: "Frontend/Design", //Insert stack or technology you have experience in
-      progressPercentage: "90%" //Insert relative proficiency in percentage
+      Stack: "Fabrication & assemblage physique",
+      progressPercentage: "90%"
     },
     {
-      Stack: "Backend",
-      progressPercentage: "70%"
+      Stack: "Conception électronique",
+      progressPercentage: "80%"
     },
     {
-      Stack: "Programming",
+      Stack: "Programmation",
       progressPercentage: "60%"
+    },
+    {
+      Stack: "Conception 3D",
+      progressPercentage: "60%"
+    },
+    {
+      Stack: "Conception sonore",
+      progressPercentage: "50%"
+    },
+    {
+      Stack: "Conception vidéo",
+      progressPercentage: "40%"
     }
   ],
-  displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
+  displayCodersrank: false
 };
 
 // Work experience section
@@ -149,24 +160,29 @@ const workExperiences = {
   experience: [
     {
       role: "Technicien d'atelier",
-      company: "Innovation CR34TE",
+      company: "Innovation CR34TE - Laval",
       companylogo: require("./assets/images/logo-cr34te.png"),
-      date: "Juin 2024 – Aujourd'hui",
-      desc: "Je construis des salles d'évasion au sein d'une équipe.",
+      date: "Juin 2025 – Aujourd'hui",
+      desc: "Assemblage, fabrication et entretien d'équipements d'éclairage et de contrôle scénique en atelier.",
       descBullets: [
-        "Assemblage de structures en bois",
-        "Assemblage et soudage de pièces électroniques"
+        "Assemblage de boîtiers de contrôle d'éclairage étanches (blocs d'alimentation, connecteurs Wago, porte-fusibles et étanchéité au silicone)",
+        "Soudage et fabrication de câbles spécialisés (U-Ground, DMX, True1, Chogori, Cat-5e/6, etc.)",
+        "Assemblage de composants électroniques et préparation de produits destinés à la vente",
+        "Nettoyage, diagnostic et réparation d'appareils scéniques",
+        "Nettoyage et réparation d’appareils"
       ]
     },
     {
-      role: "Équipe de construction et d'électronique",
-      company: "Escaparium",
+      role: "Équipe de construction et électronique",
+      company: "Escaparium inc. - Laval",
       companylogo: require("./assets/images/logo-escape.png"),
-      date: "Juin 2023 – Juin 2024",
-      desc: "Je construis des salles d'évasion au sein d'une équipe.",
+      date: "Juin 2023 – Juin 2025",
+      desc: "Construction de salles d'évasion au sein d'une équipe.",
       descBullets: [
         "Assemblage de structures en bois",
-        "Assemblage et soudage de pièces électroniques"
+        "Soudage électronique et programmation",
+        "Conception 3D et impression 3D",
+        "Installation d’appareils électroniques (microphones, haut-parleurs, lumières, projecteurs et caméras de surveillance)"
       ]
     }
   ]
@@ -416,7 +432,7 @@ const contactInfo = {
   title: emoji("Me contacter ☎️"),
   subtitle:
     "Envie de discuter d'un projet ou simplement de dire bonjour ? Ma boîte de réception est ouverte à tous.",
-  number: "(408) 408-6666",
+  number: "(438) 408-7396",
   email_address: "Antoine_haddad1@yahoo.ca"
 };
 
