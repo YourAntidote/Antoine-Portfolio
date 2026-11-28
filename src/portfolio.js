@@ -123,7 +123,7 @@ const educationInfo = {
 // Your top 3 proficient stacks/tech experience
 
 const techStack = {
-  viewSkillBars: true, // Passe à true quand tu veux afficher la section
+  viewSkillBars: false, // Passe à true quand tu veux afficher la section
   experience: [
     {
       Stack: "Fabrication & assemblage physique",
@@ -200,11 +200,57 @@ const openSource = {
 
 const bigProjects = {
   title: "Mes projets",
-  subtitle: "Mes meilleurs projets jusqu'à ce jour !",
+  subtitle: "Mes meilleurs projets interactifs jusqu'à ce jour !",
   projects: [
     {
+      image: require("./assets/images/voiture.png"),
+      projectName: "Voiture",
+      projectDesc:
+        "Voiture munis de 2 capteurs de distance et d'un détecteur de couleur. Lorsqu'une couleur était détecter sous la voiture, des sons de divers objets était retentis via des moteurs et des solénoides placés sous la table.",
+      role: "Rôle: Codeur Arduino et conceptualisateur électronique.",
+      technology: "C#, OSC, ESP32, ToF Distance, TCS3200.",
+      footerLink: [
+        {
+          name: "Voiture - Youtube",
+          url: "https://youtube.com/shorts/lbJhwB5Z5Ys"
+        },
+        {
+          name: "Voiture #2- Youtube",
+          url: "https://youtube.com/shorts/uMcdq9jU95o"
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/crystal.png"),
+      projectName: "Coup de Main ",
+      projectDesc:
+        "Un accéléromètre était installé dans une fausse main et permettait d'interagir avec les scènes Unity et son environnement.",
+      role: "Rôle: Codeur Arduino et concepteur de l'environnement Unity.",
+      technology: "C#, Max 8, OSC, Unity, MPU6050.",
+      footerLink: [
+        {
+          name: "Coup de Main - Youtube",
+          url: "https://www.youtube.com/watch?v=hsqChgZUr-U"
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/crystal.png"),
+      projectName: "Crystal",
+      projectDesc:
+        "Prestation musical en temps réel en utilisant des capteurs arduino comme instrument de musique.",
+      role: "Rôle: Codeur Arduino et communication entre les microcontrôleurs et l'ordinateur via le réseau (Open Sound Control).",
+      technology: "Abelton, VCV Rack, ESP32, ToF Distance, Max 8.",
+      footerLink: [
+        {
+          name: "Crystal (Projet Final AUT 2024) - Youtube",
+          url: "https://www.youtube.com/watch?v=RKzFoH_a_E8"
+        }
+      ]
+    },
+    {
       image: require("./assets/images/Sonalux.png"),
-      projectName: "Sonalux",
+      projectName: "Crystal",
       projectDesc:
         "Sonalux est le projet de fin de DEC que j'ai réalisé avec trois autres coéquipiers. Nous avons mis en commun nos trois années d'apprentissage pour créer une œuvre d'interaction audiovisuelle.",
       role: "Rôle: Installateur de l'espace, codeur Arduino et communication entre les microcontrôleurs et l'ordinateur via le réseau (Open Sound Control).",
@@ -220,6 +266,47 @@ const bigProjects = {
         }
       ]
     },
+    {
+      image: require("./assets/images/showcase.jpg"),
+      projectName: "Showcase",
+      projectDesc: "Une compilation de projets de 2021 à 2024.",
+      footerLink: [
+        {
+          name: "Showcase - Youtube",
+          url: "https://www.youtube.com/watch?v=-SxqlomsQM0"
+        }
+        //  you can add extra buttons here.
+      ]
+    },
+    {
+      image: require("./assets/images/telephone.png"),
+      projectName: "Télephone",
+      projectDesc:
+        "Création d'un puzzle pour une salle d'évasion en utilisant un vieux téléphone et un arduino.",
+      technology: "Languages: C#, Arduino Mega, Adafruit MP3 Player .",
+      footerLink: [
+        {
+          name: "GuessWhoLoL",
+          url: "https://yourantidote.github.io/GuessWhoLoL/"
+        }
+        //  you can add extra buttons here.
+      ]
+    },
+    {
+      image: require("./assets/images/telephone.png"),
+      projectName: "Télécommande Projo",
+      projectDesc:
+        "Conception d'une télécommande pour contrôle un vieux projecteur par le réseau.",
+      technology: "Languages: C#, Arduino D1 Wifi.",
+      footerLink: [
+        {
+          name: "Télécommande Projo - Youtube",
+          url: "https://www.youtube.com/watch?v=hM7xwQ49NBo"
+        }
+        //  you can add extra buttons here.
+      ]
+    }
+    /*    
     {
       image: require("./assets/images/GuessWhoLoL.png"),
       projectName: "GuessWhoLoL",
@@ -306,7 +393,7 @@ const bigProjects = {
           url: "https://youtu.be/mMlv-xTHmVM"
         }
       ]
-    }
+    }*/
   ],
   display: true // Set false to hide this section, defaults to true
 };
