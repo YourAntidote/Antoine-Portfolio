@@ -203,7 +203,7 @@ const bigProjects = {
   subtitle: "Mes meilleurs projets interactifs jusqu'à ce jour !",
   projects: [
     {
-      image: require("./assets/images/voiture.png"),
+      image: require("./assets/images/img14.jpg"),
       projectName: "Voiture",
       projectDesc:
         "Voiture munis de 2 capteurs de distance et d'un détecteur de couleur. Lorsqu'une couleur était détecter sous la voiture, des sons de divers objets était retentis via des moteurs et des solénoides placés sous la table.",
@@ -221,7 +221,7 @@ const bigProjects = {
       ]
     },
     {
-      image: require("./assets/images/crystal.png"),
+      image: require("./assets/images/main.png"),
       projectName: "Coup de Main ",
       projectDesc:
         "Un accéléromètre était installé dans une fausse main et permettait d'interagir avec les scènes Unity et son environnement.",
@@ -293,7 +293,7 @@ const bigProjects = {
       ]
     },
     {
-      image: require("./assets/images/telephone.png"),
+      image: require("./assets/images/telecommande.png"),
       projectName: "Télécommande Projo",
       projectDesc:
         "Conception d'une télécommande pour contrôle un vieux projecteur par le réseau.",
