@@ -1,15 +1,17 @@
 {
   "files": {
     "main.css": "/Antoine-Portfolio/static/css/main.222b920f.css",
-    "main.js": "/Antoine-Portfolio/static/js/main.b5a74616.js",
+    "main.js": "/Antoine-Portfolio/static/js/main.ee2a24b0.js",
     "static/css/64.bba8fa55.chunk.css": "/Antoine-Portfolio/static/css/64.bba8fa55.chunk.css",
     "static/js/64.5377ac0b.chunk.js": "/Antoine-Portfolio/static/js/64.5377ac0b.chunk.js",
     "static/css/769.b3cbb36b.chunk.css": "/Antoine-Portfolio/static/css/769.b3cbb36b.chunk.css",
     "static/js/769.f4d3e1ab.chunk.js": "/Antoine-Portfolio/static/js/769.f4d3e1ab.chunk.js",
-    "static/media/voiture.png": "/Antoine-Portfolio/static/media/voiture.d539a3e99f858003f49c.png",
+    "static/media/telecommande.png": "/Antoine-Portfolio/static/media/telecommande.df0d94214d1ef65c76c7.png",
+    "static/media/main.png": "/Antoine-Portfolio/static/media/main.e6eb8a3a5e3f2c203ce7.png",
     "static/media/crystal.png": "/Antoine-Portfolio/static/media/crystal.f22334a43fa91911bb24.png",
     "static/media/Sonalux.png": "/Antoine-Portfolio/static/media/Sonalux.30f09396ada373aeed41.png",
     "static/media/telephone.png": "/Antoine-Portfolio/static/media/telephone.c31b68ba3e873b2b2270.png",
+    "static/media/img14.jpg": "/Antoine-Portfolio/static/media/img14.3bca3b2f10ae32843936.jpg",
     "static/media/showcase.jpg": "/Antoine-Portfolio/static/media/showcase.9cbb3dd01f6a97b1a0e0.jpg",
     "static/media/Montserrat-Regular.ttf": "/Antoine-Portfolio/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
     "static/media/Agustina.woff": "/Antoine-Portfolio/static/media/Agustina.eb0c59dda4cc308cba96.woff",
@@ -22,7 +24,7 @@
     "index.html": "/Antoine-Portfolio/index.html",
     "static/media/talksCardBack.svg": "/Antoine-Portfolio/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
     "main.222b920f.css.map": "/Antoine-Portfolio/static/css/main.222b920f.css.map",
-    "main.b5a74616.js.map": "/Antoine-Portfolio/static/js/main.b5a74616.js.map",
+    "main.ee2a24b0.js.map": "/Antoine-Portfolio/static/js/main.ee2a24b0.js.map",
     "64.bba8fa55.chunk.css.map": "/Antoine-Portfolio/static/css/64.bba8fa55.chunk.css.map",
     "64.5377ac0b.chunk.js.map": "/Antoine-Portfolio/static/js/64.5377ac0b.chunk.js.map",
     "769.b3cbb36b.chunk.css.map": "/Antoine-Portfolio/static/css/769.b3cbb36b.chunk.css.map",
@@ -30,6 +32,6 @@
   },
   "entrypoints": [
     "static/css/main.222b920f.css",
-    "static/js/main.b5a74616.js"
+    "static/js/main.ee2a24b0.js"
   ]
 }
