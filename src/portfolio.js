@@ -135,7 +135,7 @@ const techStack = {
     },
     {
       Stack: "Programmation",
-      progressPercentage: "60%"
+      progressPercentage: "70%"
     },
     {
       Stack: "Conception 3D",
@@ -143,11 +143,11 @@ const techStack = {
     },
     {
       Stack: "Conception sonore",
-      progressPercentage: "50%"
+      progressPercentage: "40%"
     },
     {
       Stack: "Conception vidéo",
-      progressPercentage: "40%"
+      progressPercentage: "30%"
     }
   ],
   displayCodersrank: false
@@ -369,7 +369,7 @@ const achievementSection = {
       ]
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Blogs Section
@@ -393,7 +393,7 @@ const blogSection = {
         "React is a JavaScript library for building User Interface. It is maintained by Facebook and a community of individual developers and companies."
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Talks Sections
