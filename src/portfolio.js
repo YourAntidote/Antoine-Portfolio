@@ -26,7 +26,7 @@ const greeting = {
     "Créateur en médias interactifs et technicien en conception électronique et physique. Je conçois des installations et des expériences qui relient le matériel, l'électronique et le numérique."
   ),
   resumeLink:
-    "https://drive.google.com/file/d/10QKJe3uKXQXKM0KuiS4jKtFXZNPZDa_z/view?usp=drive_link", // Set to empty to hide the button
+    "https://drive.google.com/file/d/116JxhRz4-QbetxNSBccV4lgUHZ5Ry1Wn/view?usp=sharing", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -206,8 +206,7 @@ const bigProjects = {
       image: require("./assets/images/img14.jpg"),
       projectName: "Voiture",
       projectDesc:
-        "Voiture munis de 2 capteurs de distance et d'un détecteur de couleur. Lorsqu'une couleur était détecter sous la voiture, des sons de divers objets était retentis via des moteurs et des solénoides placés sous la table.",
-      role: "Rôle: Codeur Arduino et conceptualisateur électronique.",
+        "Petit véhicule motorisé naviguant sur une table avec rebords et tracés de marqueurs effaçables. Deux capteurs de distance évitent les obstacles, tandis qu'un capteur de couleur envoie un signal sans fil à un second ESP32 sous la table pour déclencher des sons via huit relais, moteurs et solénoïdes sur divers objets.",
       technology: "C#, OSC, ESP32, ToF Distance, TCS3200.",
       footerLink: [
         {
@@ -215,7 +214,7 @@ const bigProjects = {
           url: "https://youtube.com/shorts/lbJhwB5Z5Ys"
         },
         {
-          name: "Voiture #2- Youtube",
+          name: "Table - Youtube",
           url: "https://youtube.com/shorts/uMcdq9jU95o"
         }
       ]
@@ -224,8 +223,7 @@ const bigProjects = {
       image: require("./assets/images/main.png"),
       projectName: "Coup de Main ",
       projectDesc:
-        "Un accéléromètre était installé dans une fausse main et permettait d'interagir avec les scènes Unity et son environnement.",
-      role: "Rôle: Codeur Arduino et concepteur de l'environnement Unity.",
+        "Une main en plastique équipée d'un capteur MPU6050 reproduit ses mouvements en temps réel dans Unity. L'utilisateur peut faire voler des balles dans une maison, lancer des objets depuis un rocher ou renverser les rayons d'un supermarché.",
       technology: "C#, Max 8, OSC, Unity, MPU6050.",
       footerLink: [
         {
@@ -238,8 +236,8 @@ const bigProjects = {
       image: require("./assets/images/crystal.png"),
       projectName: "Crystal",
       projectDesc:
-        "Prestation musical en temps réel en utilisant des capteurs arduino comme instrument de musique.",
-      role: "Rôle: Codeur Arduino et communication entre les microcontrôleurs et l'ordinateur via le réseau (Open Sound Control).",
+        "Performance musicale en temps réel jouée à l'aide de capteurs de distance ToF. Un capteur module l'octave d'un son cristallin tandis que l'autre ajuste la fréquence de pulsation de son LFO.",
+      role: "Rôle: Codeur Arduino et communication entre le microcontrôleur et VCV Rack via le réseau (Open Sound Control).",
       technology: "Abelton, VCV Rack, ESP32, ToF Distance, Max 8.",
       footerLink: [
         {
@@ -269,7 +267,7 @@ const bigProjects = {
     {
       image: require("./assets/images/Signature.jpg"),
       projectName: "Showcase",
-      projectDesc: "Une compilation de projets de 2021 à 2024.",
+      projectDesc: "Compilation de projets personnels et collégiaux réalisés de 2021 à 2024 autour de l'interactivité, de l'audiovisuel et de l'électronique.",
       footerLink: [
         {
           name: "Showcase - Youtube",
@@ -282,12 +280,12 @@ const bigProjects = {
       image: require("./assets/images/telephone.png"),
       projectName: "Télephone",
       projectDesc:
-        "Création d'un puzzle pour une salle d'évasion en utilisant un vieux téléphone et un arduino.",
-      technology: "Languages: C#, Arduino Mega, Adafruit MP3 Player .",
+        "Énigme de salle d'évasion intégrée à un ancien téléphone filaire relié à un Arduino. Lorsqu'un joueur compose la bonne séquence de touches, le combiné émet une série de bips servant d'indice pour la suite du jeu.",
+      technology: "C#, Arduino Mega, Adafruit MP3 Player .",
       footerLink: [
         {
-          name: "GuessWhoLoL",
-          url: "https://yourantidote.github.io/GuessWhoLoL/"
+          name: "Téléphone - Youtube Shorts",
+          url: "https://youtube.com/shorts/rpLcdMGlJWg"
         }
         //  you can add extra buttons here.
       ]
@@ -296,11 +294,11 @@ const bigProjects = {
       image: require("./assets/images/telecommande.png"),
       projectName: "Télécommande Projo",
       projectDesc:
-        "Conception d'une télécommande pour contrôle un vieux projecteur par le réseau.",
-      technology: "Languages: C#, Arduino D1 Wifi.",
+        "Télécommande connectée basée sur un Arduino Wi-Fi et des diodes IR pour allumer ou éteindre un ancien projecteur à distance selon la progression du jeu. Cela permet d'afficher un indice au bon moment tout en préservant la durée de vie de la lampe.",
+      technology: "C#, Arduino D1 Wifi, IR.",
       footerLink: [
         {
-          name: "Télécommande Projo - Youtube",
+          name: "Télécommande Projo - Youtube Shorts",
           url: "https://www.youtube.com/watch?v=hM7xwQ49NBo"
         }
         //  you can add extra buttons here.
